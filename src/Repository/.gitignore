@@ -1,0 +1,22 @@
+# Composer
+/vendor/
+
+# Symfony cache & logs
+/var/
+
+# Environment variables
+.env.local
+.env.local.php
+.env.*.local
+
+# Symfony Encore (si luego usas webpack)
+node_modules/
+public/build/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
